@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="yoga-wasm: Run the Yoga Flexbox layout engine from Python through WebAssembly" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="yoga-wasm: Planned Python binding for the Yoga layout engine, with only a stub so far" width="880"></p>
 
-<p align="center"><strong>Run the Yoga Flexbox layout engine from Python through WebAssembly</strong></p>
+<p align="center"><strong>Planned Python binding for the Yoga layout engine, with only a stub so far</strong></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/python-yoga-wasm" alt="License"></a> <a href="https://github.com/conao3/python-yoga-wasm/stargazers"><img src="https://img.shields.io/github/stars/conao3/python-yoga-wasm?style=flat" alt="GitHub stars"></a></p>
 
