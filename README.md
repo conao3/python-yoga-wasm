@@ -1,4 +1,12 @@
-# yoga-wasm
+<p align="center"><img src="docs/assets/banner.png" alt="yoga-wasm: Run the Yoga Flexbox layout engine from Python through WebAssembly" width="880"></p>
+
+<p align="center"><strong>Run the Yoga Flexbox layout engine from Python through WebAssembly</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/python-yoga-wasm" alt="License"></a> <a href="https://github.com/conao3/python-yoga-wasm/stargazers"><img src="https://img.shields.io/github/stars/conao3/python-yoga-wasm?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#installation">Installation</a> | <a href="#development">Development</a> | <a href="#license">License</a></p>
+
+<h1>yoga-wasm</h1>
 
 Python bindings for [Yoga](https://yogalayout.dev/), Facebook's cross-platform layout engine, via WebAssembly.
 
